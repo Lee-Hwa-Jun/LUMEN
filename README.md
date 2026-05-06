@@ -1,3 +1,10 @@
+![샘플 이미지](https://github.com/Lee-Hwa-Jun/LUMEN/blob/main/screenshot/IMG_0699.PNG)
+![샘플 이미지](https://github.com/Lee-Hwa-Jun/LUMEN/blob/main/screenshot/IMG_0700.PNG)
+![샘플 이미지](https://github.com/Lee-Hwa-Jun/LUMEN/blob/main/screenshot/IMG_0701.PNG)
+![샘플 이미지](https://github.com/Lee-Hwa-Jun/LUMEN/blob/main/screenshot/IMG_0702.PNG)
+![샘플 이미지](https://github.com/Lee-Hwa-Jun/LUMEN/blob/main/screenshot/IMG_0703.PNG)
+
+
 # LUMEN
 
 LUMEN is a native SwiftUI iOS app for sleep-pattern awareness, REM cue scheduling, and local dream journaling. It reads the user's own HealthKit sleep analysis data, estimates likely REM cue windows from historical patterns, and helps track recurring dream signs.
