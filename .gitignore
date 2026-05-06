@@ -1,0 +1,5 @@
+.omx/
+.build/
+*.xcresult
+*.xcuserstate
+xcuserdata/
